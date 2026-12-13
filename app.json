@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "SoloxESPORTS",
+    "slug": "soloxesports",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.soloxesports.app"
+    },
+    "splash": {
+      "backgroundColor": "#090711"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
